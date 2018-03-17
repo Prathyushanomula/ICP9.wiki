@@ -24,6 +24,8 @@ Inserted data with mobile number:
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(80).png)
 
+The following is the output for the code in the nodejs command prompt:
+
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/op1.png)
 
 
