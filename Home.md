@@ -20,7 +20,7 @@ Inserted the document in to the database with fields like fname, lname, universi
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(79).png)
 
-Inserted data with mobile number:
+Connected to mongodb database through MongoConnection.js file:
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(80).png)
 
