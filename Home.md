@@ -16,6 +16,8 @@ Created a new collection in Mlab and added a user to it
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(78).png)
 
+Inserted the document in to the database with fields like fname, lname, university, mailid, mobile number, address, education:
+
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(79).png)
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(80).png)
