@@ -12,6 +12,14 @@ Created a new collection in Mlab account and added a user to it:
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(81).png)
 
+### MongoDB CRUD
+
+This project integrates REST service and MongoDB. The application demonstrates how REST services can be used to Create Read Update and Delete(CRUD operations).
+
+### Frontend and Backend
+
+The Backend for the project is done using mongo drivers, A REST service is created to perform Delete, Update, Insert and select operations in to the MongoDB. The Frontend is implemented using HTML and Javascript on webstorm and run on the local host browser of the webstorm. 
+
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(77).png)
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(78).png)
