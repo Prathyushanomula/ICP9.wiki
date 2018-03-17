@@ -8,7 +8,7 @@
 
 ### Partner's Wiki: 
 
-Created a new collection in Mlab and added a user to it
+Created a new collection in Mlab account and added a user to it:
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(81).png)
 
