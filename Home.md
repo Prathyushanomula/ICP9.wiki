@@ -1,12 +1,14 @@
-### Welcome to the ICP9 wiki!
+## Welcome to the ICP9 wiki!
 
-## Team 4-2
+### Team 4-2
 
 Team Members:
 1. Sree Prathyusha Nomula
 2. Sasleen Reza Shaik
 
 Partner's Wiki: 
+
+Created a new collection in Mlab and added a user to it
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(81).png)
 
