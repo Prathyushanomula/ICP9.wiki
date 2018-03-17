@@ -20,9 +20,12 @@ This project integrates REST service and MongoDB. The application demonstrates h
 
 The Backend for the project is done using mongo drivers, A REST service is created to perform Delete, Update, Insert and select operations in to the MongoDB. The Frontend is implemented using HTML and Javascript on webstorm and run on the local host browser of the webstorm. 
 
+
 Inserted the document in to the database with fields like fname, lname, university, mailid, address, education:
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(79).png)
+
+Search all user by name:
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(77).png)
 
