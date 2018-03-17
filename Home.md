@@ -8,6 +8,7 @@ Team Members:
 
 Partner's Wiki: 
 
+![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(81).png)
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(77).png)
 
