@@ -28,7 +28,7 @@ Inserted the document in to the database with fields like fname, lname, universi
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(79).png)
 
-Connected to mongodb database through MongoConnection.js file:
+Connected to mongodb database through MongoConnection.js file by importing module mongoDB and URL of database and also the connection code:
 
 ![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(80).png)
 
