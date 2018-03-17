@@ -10,7 +10,7 @@
 
 Created a new collection in Mlab account and added a user to it:
 
-![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(81).png)
+![](https://github.com/Prathyushanomula/ICP9/blob/master/documentation/Screenshot%20(82).png)
 
 ### MongoDB CRUD
 
