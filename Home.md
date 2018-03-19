@@ -6,7 +6,7 @@
 1. Sree Prathyusha Nomula
 2. Sasleen Reza Shaik
 
-### Partner's Wiki: 
+### Partner's Wiki: https://github.com/SASLEENREZA/ASE-ICPs/wiki/ICP-9
 
 Created a new collection in Mlab account and added a user to it:
 
